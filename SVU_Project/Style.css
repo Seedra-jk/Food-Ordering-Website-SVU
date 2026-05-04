@@ -1,0 +1,97 @@
+﻿/* 1. التنسيقات العامة لكل الصفحات */
+body {
+    background-color: #f0f8ff; /* لون أزرق فاتح جداً */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. تنسيق العناوين */
+h1, h3 {
+    color: #d35400; /* لون برتقالي غامق يناسب المطاعم */
+    border-bottom: 2px solid #2c3e50; 
+    padding-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+/* 3. تنسيق الجدول (الوجبات والبيانات الشخصية) */
+table {
+    border-collapse: collapse; /* لجعل الخطوط مفردة وليست مزدوجة */
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+}
+
+table, th, td {
+    border: 1px solid #2c3e50;
+    padding: 12px;
+}
+
+th {
+    background-color: #d35400;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* تلوين الأسطر الزوجية لسهولة القراءة */
+}
+
+/* 4. تنسيق قائمة التنقل (الروابط) */
+nav {
+    margin-top: 30px;
+    width: 100%;
+}
+
+nav a {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 5px;
+    transition: 0.3s; /* تأثير ناعم عند مرور الماوس */
+}
+
+nav a:hover {
+    background-color: #d35400;
+}
+
+/* 5. تنسيق نموذج الطلب (مهم جداً للوظيفة) */
+#orderForm {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #d35400;
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 350px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+
+#submitBtn, #continueBtn {
+    background-color: #27ae60; /* لون أخضر للأزرار التفاعلية */
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#submitBtn:hover, #continueBtn:hover {
+    background-color: #219150;
+}
+
+/* تنسيق الصور لتكون متناسقة */
+img {
+    border-radius: 5px;
+    object-fit: cover;
+}

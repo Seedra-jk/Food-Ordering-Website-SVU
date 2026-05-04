@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>الوجبات - مطعمنا</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="myFunctions.js"></script>
+</head>
+<body>
+    <h1>قائمة الوجبات المميزة</h1>
+
+    <table border="1" id="mealsTable">
+        <thead>
+            <tr>
+                <th>الرمز</th>
+                <th>الصورة</th>
+                <th>الوجبة</th>
+                <th>السعر</th>
+                <th>إظهار التفاصيل</th>
+                <th>اختيار</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>SF-001</td>
+                <td><img src="fish.jpg" width="60" alt="وجبة سمك"></td>
+                <td>وجبة سمك بوري مشوي</td>
+                <td>110000 ل.س</td>
+                <td><input type="checkbox" class="showDetails"></td>
+                <td><input type="checkbox" class="selectMeal" data-price="110000"></td>
+            </tr>
+            <tr class="detailsRow" style="display:none;">
+                <td colspan="6">المكونات: سمك بوري، ملح، فلفل، زيت زيتون، ثوم، طماطم، ليمون.</td>
+            </tr>
+
+            <tr>
+                <td>PA-002</td>
+                <td><img src="pasta.jpg" width="60" alt="باستا"></td>
+                <td>باستا وايت صوص</td>
+                <td>45000 ل.س</td>
+                <td><input type="checkbox" class="showDetails"></td>
+                <td><input type="checkbox" class="selectMeal" data-price="45000"></td>
+            </tr>
+            <tr class="detailsRow" style="display:none;">
+                <td colspan="6">المكونات: معكرونة، كريمة طبخ، فطر، جبنة بارميزان.</td>
+            </tr>
+
+            <tr>
+                <td>PZ-003</td>
+                <td><img src="pizza.jpg" width="60" alt="بيتزا"></td>
+                <td>بيتزا مارغريتا</td>
+                <td>60000 ل.س</td>
+                <td><input type="checkbox" class="showDetails"></td>
+                <td><input type="checkbox" class="selectMeal" data-price="60000"></td>
+            </tr>
+            <tr class="detailsRow" style="display:none;">
+                <td colspan="6">المكونات: عجينة بيتزا، صوص طماطم طبيعي، جبنة موزاريلا، ريحان طازج.</td>
+            </tr>
+
+            <tr>
+                <td>BR-004</td>
+                <td><img src="burger.jpg" width="60" alt="برغر"></td>
+                <td>برغر دجاج كلاسيك</td>
+                <td>55000 ل.س</td>
+                <td><input type="checkbox" class="showDetails"></td>
+                <td><input type="checkbox" class="selectMeal" data-price="55000"></td>
+            </tr>
+            <tr class="detailsRow" style="display:none;">
+                <td colspan="6">المكونات: صدر دجاج مشوي، خس، مايونيز، مخلل، خبز برغر بالسمسم.</td>
+            </tr>
+
+            <tr>
+                <td>SD-005</td>
+                <td><img src="salad.jpg" width="60" alt="سلطة"></td>
+                <td>سلطة سيزر بالدجاج</td>
+                <td>35000 ل.س</td>
+                <td><input type="checkbox" class="showDetails"></td>
+                <td><input type="checkbox" class="selectMeal" data-price="35000"></td>
+            </tr>
+            <tr class="detailsRow" style="display:none;">
+                <td colspan="6">المكونات: خس روماني، قطع دجاج مشوية، صوص سيزر، كروتون، جبنة بارميزان.</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <br>
+    <button id="continueBtn">متابعة</button>
+
+    <div id="orderForm" style="display:none;">
+        <h3>نموذج الطلب</h3>
+        <form id="detailsForm">
+            الاسم الكامل (English Only): <input type="text" id="fullName"><br><br>
+            رقم الحساب المصرفي (6 خانات): <input type="text" id="bankAccount" required><br><br>
+            رقم الموبايل (سيريتل/MTN): <input type="text" id="mobile"><br><br>
+            تاريخ الطلب (dd-mm-yyyy): <input type="text" id="orderDate"><br><br>
+            <input type="button" id="submitBtn" value="إرسال">
+        </form>
+    </div>
+
+    <nav>
+        <hr>
+        <a href="home.html">الرئيسية</a> | 
+        <a href="AboutUs.html">من نحن</a> | 
+        <a href="Meals.html">الوجبات</a>
+    </nav>
+</body>
+</html>
